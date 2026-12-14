@@ -3,7 +3,7 @@
 
 package:
   name: r-nestcolor
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ca04e8cab8a12eef3e936e20461eee30aefc063908f0cc1cf81b9bca18b32ced
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
